@@ -6,7 +6,7 @@
   - [Clientes](Clientes)
   - [Tarjetas](Tarjetas)
   - [Planes](Planes)
-  - [Subscripciones](Subscripciones)
+  - [Suscripciones](Suscripciones)
   - [Órdenes](Ordenes)
   - [Eventos](Eventos)
   - [IINs](IINs)
